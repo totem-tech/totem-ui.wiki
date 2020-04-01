@@ -1,1 +1,1 @@
-# About the Parthers module
+# About the Partners Module
