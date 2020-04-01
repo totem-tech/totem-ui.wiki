@@ -1,0 +1,16 @@
+### How to Navigate Totem
+
+The Totem UI has these navigation elements: 
+
+1. The Header bar with icons and menu items
+2. The Side bar Navigation
+3. The Main Content window
+4. The Modules inside the main contents window, which display:
+    * Lists or tables with actions for each line.
+    * Search boxes
+    * Action buttons which trigger:
+        * Modal forms
+        * Alert pop-ups, and confirmation windows
+        * Changes to data
+5. Closing buttons
+6. Help buttons and information

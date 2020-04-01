@@ -1,1 +1,1 @@
-About the Identities Module
+### What is the Identities Module?
