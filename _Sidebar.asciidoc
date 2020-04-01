@@ -2,7 +2,7 @@
 
 [Home](Home)
 
-    [Basic Navigation](Navigation)
+[Basic Navigation](Navigation)
 
 ### Modules
 
