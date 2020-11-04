@@ -2,17 +2,21 @@
 
 Identities are either businesses or some personal idenity that you want to create. We have puposely left the definition vague, because it depends on how simple or complex you want your identity usage to be. 
 
-In larger businesses the Identity is usually a cost-center or profit-center or a budget holder. 
+For example When Totem is used in larger businesses the Identity is usually a cost-center or profit-center or a budget holder. These are more complex administrative use-cases that will be familiar to anyone who has ever worked in corporate. 
 
-These are more complex administrative use cases that will be familiar to anyone who has ever worked in corporate. Totem is "enterprise ready" by design but works just as well even if you are just a startup.
+Although Totem is "enterprise ready" by design it works just as well even if you are just a startup.
 
-### Example
+### Example of Identity usage
 
-Tom is starting a healthy cat-food company. He has a Totem identity for himself, but now he wants to set one up for his business. It doesn't matter that he has not officially incorporated the business, because he doesn't know how it will work out, but that doesn't matter in Totem. All identities are equal.
+Tom is starting a healthy cat-food company. He has a Totem identity for himself "Tom", but now he wants to set one up for his business. 
 
-Tom creates a new Identity called "Tom's Healthy Cat Food Co.".
+In Totem we do not make the distinction of an officially incorporated business and as Tom doesn't know how his new venture will work out it's useful that he can create a new business and have all the accounting functionality by simply creating a new identity.
 
-Tom can switch between his own Identity and Tom's Healthy Cat Food Co. by simply using the dropdown menu in the header bar at the top right hand corner of the screen. All functions of Totem are attached to whichever identity is selected.
+Tom creates an Identity and calls it "Tom's Healthy Cat Food Co.".
+
+Tom can switch between this new Identity and his own personal identity by simply using the dropdown menu in the header bar at the top right hand corner of the screen. 
+
+**All functionality of Totem are attached to whichever identity is selected.**
 
 ## Sharing
 
