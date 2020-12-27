@@ -16,7 +16,13 @@
 
 [Timekeeping Module](Timekeeping)
 
+[Tasks Module](Tasks)
+
 [Transfer Module](Transfer)
+
+[Financial Statements Module](Financial)
+
+### Settings & Utilities
 
 [History Module](History)
 
